@@ -6,9 +6,9 @@ import org.springframework.boot.context.properties.ConfigurationPropertiesScan;
 
 @SpringBootApplication
 @ConfigurationPropertiesScan
-public class GbAdminPanelApplication {
+public class GbAdminApplication {
 
     public static void main(String[] args) {
-        SpringApplication.run(GbAdminPanelApplication.class, args);
+        SpringApplication.run(GbAdminApplication.class, args);
     }
 }
