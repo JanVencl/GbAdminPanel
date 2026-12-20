@@ -12,9 +12,9 @@
     </parent>
 
     <groupId>com.graphbuff</groupId>
-    <artifactId>gb-admin-panel</artifactId>
+    <artifactId>gb-admin</artifactId>
     <version>0.1.0-SNAPSHOT</version>
-    <name>GbAdminPanel</name>
+    <name>gbAdmin</name>
     <description>Admin panel backend for GraphBuff</description>
 
     <properties>

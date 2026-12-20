@@ -84,7 +84,7 @@ class AuthController {
                 .withMaxConnectionPoolSize(4)
                 .withConnectionTimeout(5, TimeUnit.SECONDS)
                 .withConnectionAcquisitionTimeout(15, TimeUnit.SECONDS)
-                .withUserAgent("GbAdminPanel")
+                .withUserAgent("gbAdmin")
                 .build());
         SessionConnection connection;
         try (var session = driver.session(SessionConfig.forDatabase(GraphBuffService.SYSTEM_DB))) {

@@ -1,4 +1,4 @@
-# GbAdminPanel
+# gbAdmin
 
 Web admin panel for [GraphBuff](https://github.com/JanVencl/graphbuff) — control, inspect and manage GraphBuff servers.
 

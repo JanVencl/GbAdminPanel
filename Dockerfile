@@ -1,4 +1,4 @@
-# GbAdminPanel: build the React frontend, bundle it into the Spring Boot jar as static
+# gbAdmin: build the React frontend, bundle it into the Spring Boot jar as static
 # resources, then run the jar on a JRE. One container serves both the UI and /api on 8080.
 
 FROM node:22-bookworm-slim AS frontend
@@ -14,7 +14,7 @@ COPY backend/pom.xml ./
 RUN mvn -B -q dependency:go-offline
 COPY backend/src ./src
 COPY --from=frontend /app/dist ./src/main/resources/static
-RUN mvn -B -q package -DskipTests && cp target/gb-admin-panel-*.jar app.jar
+RUN mvn -B -q package -DskipTests && cp target/gb-admin-*.jar app.jar
 
 FROM eclipse-temurin:21-jre-alpine
 WORKDIR /app
